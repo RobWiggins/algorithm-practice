@@ -1,6 +1,6 @@
 function findDisappearedNumbers(nums: number[]): number[] {
 
-    nums.sort((a, b) => a - b)
+    // nums.sort((a, b) => a - b)
     
     const numsSet = new Set(nums)
 
